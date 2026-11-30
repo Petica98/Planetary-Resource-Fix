@@ -9,4 +9,7 @@ In future patches I might compatibility patch with tedds regolith mod, but I thi
 I do also think regolith makes more sense as a deposit type instead of a resource itself looking at the current game
 
 Atmosphere I will tend to keep mass the same as is in game as to not absolutely destroy any hope of terraforming with a factor per planet
-Ground resources I tend to devide by 1,000,000 (1 million) as to bring teratons to metatons, a more balance-able number usually
+Ground resources I tend to devide by 1,000,000 (1 million) as to bring teratons to metatons, a more balance-able number usually <- this might change with a later update
+
+For asteroids I now take the Accessable Minable Volume "AMV" (as found in Prescious and structural metals on asteroids - Jan-2023) and take the pre-generated resources to throw the mining factor on the AMV. This should at least work on all newly generated asteroids so resource respawning should be higher as well.
+The rest I might make regolith esque extractable resources (e.g. Olivine regolith being Fe2SiO4)

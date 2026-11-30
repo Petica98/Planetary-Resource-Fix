@@ -505,6 +505,7 @@ DEIMOS:
     explorationLevel: 0
     preliminaryExplored: true
 
+# Pregen Asteroids
 1 CERES:
   overwrite: true
   deposits:

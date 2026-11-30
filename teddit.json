@@ -1,0 +1,12 @@
+{
+  "id": "com.petica.planetary-resource-fix",
+  "name": "Realistic-ish planetary resources",
+  "version": "1.2.4",
+  "author": "Petica",
+  "description": "A more realistic mapping of the resources in our solar system.",
+  "workshopId": "3838423477",
+  "preview": "RPR.png",
+  "tags": [
+    "Teddit"
+  ]
+}
