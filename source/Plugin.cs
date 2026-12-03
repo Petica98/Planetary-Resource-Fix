@@ -2,7 +2,7 @@ using BepInEx;
 using BepInEx.Logging;
 using HarmonyLib;
 
-[BepInPlugin("petica.planetaryresourcefix", "Planetary Resource Fix", "1.2.4")]
+[BepInPlugin("petica.planetaryresourcefix", "Planetary Resource Fix", "1.2.6")]
 public class Plugin : BaseUnityPlugin
 {
     internal static ManualLogSource Log;
